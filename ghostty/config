@@ -1,0 +1,22 @@
+theme = Japanesque
+
+font-size = 16
+
+adjust-cell-height = 6
+maximize = true
+
+background-opacity = 1.0
+background-blur = false
+
+background-image = ...
+background-image-opacity = 0.15
+background-image-position = center
+background-image-fit = cover
+
+cursor-style = block
+cursor-style-blink = true
+cursor-click-to-move = true
+
+link-url = true
+
+shell-integration-features = ssh-env
